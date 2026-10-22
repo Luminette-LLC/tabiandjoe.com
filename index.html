@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tabi &amp; Joe</title>
+  <meta name="description" content="Tabi and Joe's corner of the internet: Luminette LLC, browser games, and project pages.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231c2b4d'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23f2c14e'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #eef2f7;
+      --ink: #1c2b4d;
+      --muted: #5b6880;
+      --line: #c8d2e0;
+      --glow: #f2c14e;
+      --glow-soft: rgba(242, 193, 78, 0.35);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #131b2d;
+        --ink: #e9eef6;
+        --muted: #97a4bb;
+        --line: #2b3754;
+        --glow: #f2c14e;
+        --glow-soft: rgba(242, 193, 78, 0.22);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--paper); }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero: the name is the design */
+    header.wrap {
+      padding-top: clamp(56px, 12vh, 120px);
+      padding-bottom: clamp(40px, 8vh, 72px);
+    }
+    .name {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 800;
+      font-variation-settings: "wdth" 78;
+      font-size: clamp(4.5rem, 19vw, 12.5rem);
+      line-height: 0.82;
+      letter-spacing: -0.045em;
+    }
+    .name span { display: block; }
+    .name .and {
+      font-weight: 400;
+      font-variation-settings: "wdth" 100;
+      font-size: 0.42em;
+      line-height: 1.15;
+      padding-left: 0.12em;
+      color: var(--muted);
+    }
+    /* the little light (Luminette's namesake) is the full stop after the name */
+    .lamp {
+      display: inline-block;
+      width: 0.2em;
+      height: 0.2em;
+      margin-left: 0.06em;
+      border-radius: 50%;
+      background: var(--glow);
+      box-shadow: 0 0 0 0.05em var(--glow-soft), 0 0 0.35em 0.06em var(--glow-soft);
+      vertical-align: baseline;
+      animation: lightup 1.4s ease-out 0.3s both;
+    }
+    @keyframes lightup {
+      from { opacity: 0; transform: scale(0.3); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+    .intro {
+      margin-top: 48px;
+      max-width: 34ch;
+      font-size: clamp(1.125rem, 2.4vw, 1.375rem);
+      line-height: 1.45;
+    }
+
+    /* Directory of what lives here */
+    main { flex: 1; }
+    .rooms {
+      list-style: none;
+      border-top: 2px solid var(--ink);
+    }
+    .room {
+      display: grid;
+      grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) auto;
+      gap: 8px 32px;
+      align-items: baseline;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .room h2 {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 700;
+      font-variation-settings: "wdth" 85;
+      font-size: 1.75rem;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .room p { color: var(--muted); max-width: 52ch; }
+    .status {
+      font-size: 0.9375rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .status::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: 1.5px solid var(--muted);
+      margin-right: 8px;
+      vertical-align: 1px;
+    }
+
+    footer.wrap {
+      padding-top: 48px;
+      padding-bottom: 40px;
+      color: var(--muted);
+      font-size: 0.9375rem;
+    }
+
+    @media (max-width: 640px) {
+      .room { grid-template-columns: 1fr; gap: 4px; }
+      .status { margin-top: 6px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lamp { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1 class="name" aria-label="Tabi and Joe">
+      <span>tabi</span>
+      <span class="and" aria-hidden="true">and</span>
+      <span>joe<i class="lamp" aria-hidden="true"></i></span>
+    </h1>
+    <p class="intro">Our corner of the internet. A few projects live here, and more are on the way.</p>
+  </header>
+
+  <main class="wrap">
+    <ul class="rooms">
+      <li class="room">
+        <h2>Luminette</h2>
+        <p>Marketing, AI automation and consulting from Luminette LLC.</p>
+        <span class="status">Opening soon</span>
+      </li>
+      <li class="room">
+        <h2>Games</h2>
+        <p>Small games you can play right in your browser.</p>
+        <span class="status">Opening soon</span>
+      </li>
+      <li class="room">
+        <h2>Projects</h2>
+        <p>Pages for the things we're working on and the events we're planning.</p>
+        <span class="status">Opening soon</span>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="wrap">
+    <p>&copy; 2026 Tabi &amp; Joe</p>
+  </footer>
+</body>
+</html>
