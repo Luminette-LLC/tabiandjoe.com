@@ -61,9 +61,9 @@ dl{margin:0}dd{margin:0}
 .band{max-width:1500px;margin:0 auto clamp(60px,8vw,110px)}
 #making .wide{max-width:1280px;margin:24px auto 10px}
 
-.photo{aspect-ratio:4/5;border:1px solid var(--line);background:var(--up);display:grid;place-content:center;text-align:center;padding:24px}
+.photo{aspect-ratio:4/5;object-fit:cover;object-position:50% 0;mix-blend-mode:normal}
 #about .cols{align-items:center}
-#about{background:var(--up)}#about .photo{background:var(--bg)}
+#about{background:var(--up)}
 .bio p{color:var(--ink)}.bio h2{margin-bottom:26px}.bio .n{color:var(--soft);font-size:15.5px;margin-top:26px}
 
 .qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(40px,8vw,120px);margin-top:48px}
@@ -93,7 +93,6 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .
  .hero img{position:static;transform:none;width:120%;margin:0 0 0 -6%;-webkit-mask-image:none;mask-image:none}
  .hero .in{padding-block:22px 0}
  .cols,.qa{grid-template-columns:minmax(0,1fr)}
- .photo{aspect-ratio:1}
  .parts{grid-template-columns:minmax(0,1fr);gap:0}
  .parts div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
  .parts dt{margin:0}
@@ -170,7 +169,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .
 <div class="band"><img src="img/lineup.jpg" width="2000" height="900" loading="lazy" alt="Five finished bassoon reeds in a row, wrapped in navy, ivory, wine, green and black thread"></div>
 
 <section id="about"><div class="in cols">
- <div class="photo"><span><span class="todo">Photo of Casey</span></span></div>
+ <img class="photo" src="img/casey.jpg" width="1200" height="1500" loading="lazy" alt="Casey in concert black, smiling, with an instrument case over one shoulder">
  <div class="bio"><h2>About Casey</h2>
   <p>Casey Gollihugh is a bassoonist from Fort Collins and a Colorado native. She played with the Colorado Youth Symphony Orchestra when she was young, then studied bassoon performance at the University of Northern Colorado in Greeley.</p>
   <p>She has been a member of the Northern Colorado Concert Band since 2022, and plays with the Loveland Orchestra and the Fort Collins Health and Wellness Orchestra. She also started her own quintet, The Tattered Winds.</p>
