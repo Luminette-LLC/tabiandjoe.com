@@ -1,7 +1,0 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Connection check</title><pre id="o">running</pre><script>
-const o=[];const show=()=>document.getElementById('o').textContent=o.join('\n');
-const T=[{urls:'stun:stun.l.google.com:19302'},{urls:['turn:eu-0.turn.peerjs.com:3478','turn:us-0.turn.peerjs.com:3478'],username:'peerjs',credential:'peerjsp'}];
-async function pair(name,cfg){const a=new RTCPeerConnection(cfg),b=new RTCPeerConnection(cfg),c=a.createDataChannel('x');let ok=false;const k=[];a.onicecandidate=e=>{if(e.candidate){k.push(e.candidate.type+'/'+e.candidate.protocol);b.addIceCandidate(e.candidate)}};b.onicecandidate=e=>e.candidate&&a.addIceCandidate(e.candidate);a.onicecandidateerror=e=>k.push('err '+e.errorCode);c.onopen=()=>ok=true;
-await a.setLocalDescription(await a.createOffer());await b.setRemoteDescription(a.localDescription);await b.setLocalDescription(await b.createAnswer());await a.setRemoteDescription(b.localDescription);await new Promise(r=>setTimeout(r,9000));o.push(name+': '+(ok?'CONNECTED':'no')+' | '+a.iceConnectionState+' | '+k.join(', '));show();a.close();b.close()}
-(async()=>{await Promise.all([pair('plain',{iceServers:[]}),pair('google+peerjs',{iceServers:T}),pair('relay only',{iceServers:T,iceTransportPolicy:'relay'})]);o.push('done');show()})();
-</script>
