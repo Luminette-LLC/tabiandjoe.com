@@ -6,6 +6,14 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Private bassoon lessons for middle school students, and reed making, with Casey Gollihugh in Fort Collins and online.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Casey Gollihugh, bassoon lessons">
+<meta property="og:description" content="Private bassoon lessons for middle school players, in Fort Collins or online, and help learning to make reeds.">
+<meta property="og:image" content="https://tabiandjoe.com/casey-bassoon/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0909">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
 :root{--bg:#0b0909;--up:#151111;--ink:#f1e9dc;--soft:#b9ad9e;--line:#3a322c;--gold:#e5b95f;--side:max(6vw,20px)}
@@ -57,8 +65,8 @@ dl{margin:0}dd{margin:0}
 .lead{margin:20px 0 0}
 .acts.m{margin-top:32px}
 .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;text-align:center;list-style:none;padding:0;margin:0 0 64px;font:500 25px/1.2 "Cormorant Garamond",Georgia,serif}
-#making{padding-block:clamp(90px,11vw,160px) 60px}
-.band{max-width:1500px;margin:0 auto clamp(60px,8vw,110px)}
+#making{padding-top:clamp(80px,10vw,140px)}
+#questions{border-top:1px solid var(--line)}
 #making .wide{max-width:1280px;margin:24px auto 10px}
 
 .photo{aspect-ratio:4/5;object-fit:cover;object-position:50% 0;mix-blend-mode:normal}
@@ -86,7 +94,8 @@ input[type=text]:focus,textarea:focus{outline:0;border-bottom:2px solid var(--in
 #out{border-top:1px solid var(--line);padding-top:24px}
 #out pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.6 "Instrument Sans",system-ui,sans-serif;background:var(--up);padding:22px;margin:0 0 18px}
 footer{border-top:1px solid var(--line);padding-block:34px;font-size:15px;color:var(--soft)}
-footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .name{color:var(--ink)}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+footer .in{display:flex;flex-wrap:wrap;gap:0 30px;align-items:center}footer .name{color:var(--ink)}
 
 @media(max-width:820px){
  .hero{display:block;min-height:0}
@@ -97,8 +106,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .
  .parts div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
  .parts dt{margin:0}
  #reeds .anat{width:118%;margin-left:-9%}
- .band{overflow:hidden}.band img{width:128%;max-width:none;margin-left:-14%}
- .steps{font-size:clamp(15px,4.3vw,24px);gap:4px}
+ .steps{font-size:clamp(13px,4.1vw,24px);gap:0}
 }
 @media(max-width:640px){
  .name{flex-basis:100%;margin-top:4px}nav{gap:0 24px;padding-block:14px}
@@ -107,36 +115,46 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .
  #lessons{padding-top:48px}
  .rows>div{grid-template-columns:7em minmax(0,1fr);gap:4px 16px}
  #making .wide{width:calc(100% + 24px);margin-left:-12px}
- .steps{margin-inline:-12px}
+ section{padding-block:60px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body id="top">
-<div class="draft"><div class="in">Draft. Anything in <span class="todo">gold</span> is waiting on Casey. The rest is suggested wording, and the reed pictures are computer-made stand-ins for Casey's own photos.</div></div>
+<aside class="draft" aria-label="Draft note"><div class="in">Draft. Anything in <span class="todo">gold</span> is waiting on Casey. The rest is suggested wording, and the reed pictures are computer-made stand-ins for Casey's own photos.</div></aside>
 <header>
-<div class="in"><nav aria-label="Main"><span class="name">Casey Gollihugh</span><a href="#lessons">Lessons</a><a href="#reeds">Reed making</a><a href="#about">About</a><a href="#ask">Ask</a></nav></div>
+<div class="in"><nav aria-label="Main"><span class="name">Casey Gollihugh</span><a href="#lessons">Lessons</a><a href="#about">About</a><a href="#reeds">Reed making</a><a href="#ask">Ask</a></nav></div>
 <div class="hero">
  <div class="in"><h1>Bassoon lessons from someone who makes her own reeds</h1>
  <p>Private lessons for middle school players, in Fort Collins or online, plus hands-on help learning to make reeds.</p>
  <div class="acts"><a class="btn" href="#ask" data-ask="lessons">Ask about lessons</a><a class="btn line" href="#ask" data-ask="making">Ask about reed making</a></div></div>
- <img src="img/hero.jpg" width="1600" height="1280" alt="Three bassoon reeds wrapped in ivory, wine and navy thread, lit softly against black">
+ <img fetchpriority="high" src="img/hero.jpg" width="1600" height="1280" alt="Three bassoon reeds wrapped in ivory, wine and navy thread, lit softly against black">
 </div>
 </header>
 
 <main>
 <section id="lessons"><div class="in cols">
  <div><h2>Lessons</h2>
-  <p class="lead">Middle school is when many players pick up the bassoon, often after a year or two on something else. It is a big instrument with a lot of keys for the thumbs, and a band director rarely has time to teach it one-on-one.</p>
+  <p class="lead">Middle school is when many players pick up the bassoon, often after a year or two on something else. It is a big instrument with a lot of keys for the thumbs, and a band director rarely has time to teach it one&#8209;on&#8209;one.</p>
   <div class="aside"><h3>No bassoon yet?</h3><p>You may not need to buy one. Many school bands and orchestras own a bassoon that a student can borrow, so ask the director first.</p></div></div>
- <dl class="rows">
-  <div><dt>For</dt><dd>Middle school students, one-on-one</dd></div>
+ <div><dl class="rows">
+  <div><dt>For</dt><dd>Middle school students, one&#8209;on&#8209;one</dd></div>
   <div><dt>Where</dt><dd>Casey's place or yours, or online</dd></div>
   <div><dt>Price</dt><dd><div class="price"><span>30 minutes</span><span>$35</span><span>45 minutes</span><span>$50</span><span>60 minutes</span><span>$65</span></div><span class="todo">Suggested from local rates. Casey decides</span></dd></div>
   <div><dt>First lesson</dt><dd><span class="todo">What happens, and is there a trial?</span></dd></div>
   <div><dt>Days</dt><dd><span class="todo">When Casey has openings</span></dd></div>
   <div><dt>Canceling</dt><dd><span class="todo">How much notice Casey needs</span></dd></div>
  </dl>
+  <div class="acts m"><a class="btn" href="#ask" data-ask="lessons">Ask about lessons</a></div></div>
+</div></section>
+
+<section id="about"><div class="in cols">
+ <img class="photo" src="img/casey.jpg" width="1200" height="1500" loading="lazy" alt="Casey in concert black, smiling, with an instrument case over one shoulder">
+ <div class="bio"><h2>About Casey</h2>
+  <p>Casey Gollihugh is a bassoonist from Fort Collins and a Colorado native. She played with the Colorado Youth Symphony Orchestra when she was young, then studied bassoon performance at the University of Northern Colorado in Greeley.</p>
+  <p>She has been a member of the Northern Colorado Concert Band since 2022, and plays with the Loveland Orchestra and the Fort Collins Health and Wellness Orchestra. She also started her own quintet, The Tattered Winds.</p>
+  <p>She wants instrumental music to feel welcoming to everyone, whatever their age. Her favorite composers run from Gustav Mahler and Louise Farrenc to Hans Zimmer.</p>
+  <p class="n"><span class="todo">This comes from the band's and quintet's websites, so Casey should check it. Still to add: how long Casey has taught and made reeds.</span></p></div>
 </div></section>
 
 <section id="reeds">
@@ -153,11 +171,10 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .
 </section>
 
 <section id="making"><div class="in">
- <h2>From cane to finished reed</h2>
- <p class="lead">Start by adjusting the reeds you already have, then work up to making one from a piece of cane.</p></div>
+ <h2>From cane to finished reed</h2></div>
  <div class="in"><div class="wide"><img src="img/steps.jpg" width="2000" height="800" loading="lazy" alt="Five stages of a bassoon reed: a tube of cane, a split strip, a shaped and scraped strip, a folded and wired blank, and a finished reed">
  <ol class="steps"><li>Cane</li><li>Split</li><li>Shaped</li><li>Wired</li><li>Wrapped</li></ol></div>
- <div class="cols"><div><p>Adjusting comes first for most people. It rescues reeds you would otherwise throw away.</p>
+ <div class="cols"><div><p>Start by adjusting the reeds you already have, which saves many you would otherwise throw away. Then work up to making one from a piece of cane.</p>
   <div class="acts m"><a class="btn" href="#ask" data-ask="making">Ask about reed making</a></div></div>
  <dl class="rows">
   <div><dt>Format</dt><dd>Casey's place or yours, or online<br><span class="todo">Its own session, or part of a lesson?</span></dd></div>
@@ -166,22 +183,13 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .
  </dl></div>
 </div></section>
 
-<div class="band"><img src="img/lineup.jpg" width="2000" height="900" loading="lazy" alt="Five finished bassoon reeds in a row, wrapped in navy, ivory, wine, green and black thread"></div>
-
-<section id="about"><div class="in cols">
- <img class="photo" src="img/casey.jpg" width="1200" height="1500" loading="lazy" alt="Casey in concert black, smiling, with an instrument case over one shoulder">
- <div class="bio"><h2>About Casey</h2>
-  <p>Casey Gollihugh is a bassoonist from Fort Collins and a Colorado native. She played with the Colorado Youth Symphony Orchestra when she was young, then studied bassoon performance at the University of Northern Colorado in Greeley.</p>
-  <p>She has been a member of the Northern Colorado Concert Band since 2022, and plays with the Loveland Orchestra and the Fort Collins Health and Wellness Orchestra. She also started her own quintet, The Tattered Winds.</p>
-  <p>She wants instrumental music to feel welcoming to everyone, whatever their age. Her favorite composers run from Gustav Mahler and Louise Farrenc to Hans Zimmer.</p>
-  <p class="n"><span class="todo">This comes from the band's and quintet's websites, so Casey should check it. Still to add: how long Casey has taught and made reeds.</span></p></div>
-</div></section>
-
 <section id="questions"><div class="in">
  <h2>Common questions</h2>
  <dl class="qa">
   <div><dt>Do we need to buy a bassoon?</dt><dd>Usually not at first. They are expensive, so try the school or a rental before you think about buying.</dd></div>
   <div><dt>Are my child's hands big enough?</dt><dd>The reach is wide, and it stops some younger players. Some bassoons are built with a shorter reach. <span class="todo">Casey's advice on when to start</span></dd></div>
+  <div><dt>Can a parent stay for the lesson?</dt><dd><span class="todo">Casey's answer</span></dd></div>
+  <div><dt>How do we pay?</dt><dd><span class="todo">Cash, check, Venmo, or monthly?</span></dd></div>
   <div><dt>How long does a reed last?</dt><dd>Often a few weeks of regular playing. Having two or three to rotate helps, and so does letting each one dry in a case with air holes.</dd></div>
   <div><dt>Can I learn reed making without taking lessons?</dt><dd><span class="todo">Casey's answer</span></dd></div>
  </dl>
@@ -195,10 +203,11 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:center}footer .
   <fieldset><legend>I'm asking about</legend><div class="chips">
    <label><input type="radio" name="topic" id="t-lessons" value="lessons" checked><span>Lessons</span></label>
    <label><input type="radio" name="topic" id="t-making" value="making"><span>Reed making</span></label></div></fieldset>
-  <div><label class="f" for="who">Your name</label><input type="text" id="who" autocomplete="name" required></div>
-  <div><label class="f" for="level" id="levelL">Who is it for, and what do they play now?</label><input type="text" id="level"><p class="hint" id="levelH">An age or grade is enough. No need to give a child's name.</p></div>
-  <div><label class="f" for="msg">Anything else</label><textarea id="msg"></textarea></div>
+  <div><label class="f" for="who">Your name</label><input type="text" id="who" autocomplete="name" maxlength="80" required></div>
+  <div><label class="f" for="level" id="levelL">Who is it for, and what do they play now?</label><input type="text" id="level" maxlength="200"><p class="hint" id="levelH">An age or grade is enough. No need to give a child's name.</p></div>
+  <div><label class="f" for="msg">Anything else</label><textarea id="msg" maxlength="1500"></textarea></div>
   <button class="btn" id="go" type="submit">Write my message</button>
+  <noscript><p>This form needs JavaScript. You can write to Casey directly instead.</p></noscript>
   <div id="out" hidden><p id="say" role="status"></p><pre id="text"></pre><button class="btn line" id="copy" type="button">Copy message</button></div>
  </form>
 </div></section>
@@ -216,8 +225,10 @@ const ASK = {
  lessons:['Bassoon lessons','Who is it for, and what do they play now?',"An age or grade is enough. No need to give a child's name.",'For'],
  making:['Learning to make reeds','Have you worked on reeds before?','Adjusting counts.','Experience']
 };
+const kept = {};           // each topic keeps its own answer to its own question
+let now = 'lessons';
 const topic = () => document.querySelector('[name=topic]:checked').value;
-const label = () => { const a = ASK[topic()]; $('levelL').textContent = a[1]; $('levelH').textContent = a[2]; };
+const label = () => { const t = topic(), a = ASK[t]; if (t !== now) { kept[now] = $('level').value; $('level').value = kept[t] || ''; now = t; } $('levelL').textContent = a[1]; $('levelH').textContent = a[2]; };
 const pick = t => { $('t-'+t).checked = true; label(); };
 document.querySelectorAll('[data-ask]').forEach(a => a.addEventListener('click', () => pick(a.dataset.ask)));
 document.querySelectorAll('[name=topic]').forEach(r => r.addEventListener('change', () => { label(); $('out').hidden = true; }));
@@ -225,11 +236,13 @@ if (EMAIL) {
  const a = document.createElement('a'); a.href = 'mailto:'+EMAIL; a.textContent = EMAIL;
  $('direct').replaceChildren(a); $('go').textContent = 'Email Casey';
 }
+['who','level','msg'].forEach(i => $(i).addEventListener('input', () => { $('out').hidden = true; $('who').setCustomValidity(''); }));
 $('form').addEventListener('submit', e => {
  e.preventDefault();
+ if (!$('who').value.trim()) { $('who').setCustomValidity('Please add your name.'); return $('who').reportValidity(); }
  const a = ASK[topic()], v = id => $(id).value.trim();
  const body = ['Hi Casey,', `I'm asking about ${a[0].toLowerCase()}.`, v('level') && `${a[3]}: ${v('level')}`, v('msg'), v('who')].filter(Boolean).join('\n\n');
- $('text').textContent = body; $('out').hidden = false;
+ $('text').textContent = body; $('out').hidden = false; $('out').scrollIntoView({block:'nearest'});
  $('say').textContent = EMAIL ? 'Your email app should open with this message. If it does not, copy it and send it to '+EMAIL+'.' : 'This is the message Casey would get. Nothing was sent, because the site has no email address yet.';
  if (EMAIL) location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(a[0])}&body=${encodeURIComponent(body)}`;
 });
